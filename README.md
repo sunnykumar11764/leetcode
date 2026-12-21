@@ -34,6 +34,7 @@
 | [0525-contiguous-array](https://github.com/sunnykumar11764/leetcode/tree/master/0525-contiguous-array) |
 | [0560-subarray-sum-equals-k](https://github.com/sunnykumar11764/leetcode/tree/master/0560-subarray-sum-equals-k) |
 | [0643-maximum-average-subarray-i](https://github.com/sunnykumar11764/leetcode/tree/master/0643-maximum-average-subarray-i) |
+| [0682-baseball-game](https://github.com/sunnykumar11764/leetcode/tree/master/0682-baseball-game) |
 | [0704-binary-search](https://github.com/sunnykumar11764/leetcode/tree/master/0704-binary-search) |
 | [0724-find-pivot-index](https://github.com/sunnykumar11764/leetcode/tree/master/0724-find-pivot-index) |
 | [0744-find-smallest-letter-greater-than-target](https://github.com/sunnykumar11764/leetcode/tree/master/0744-find-smallest-letter-greater-than-target) |
@@ -288,9 +289,14 @@
 |  |
 | ------- |
 | [0020-valid-parentheses](https://github.com/sunnykumar11764/leetcode/tree/master/0020-valid-parentheses) |
+| [0682-baseball-game](https://github.com/sunnykumar11764/leetcode/tree/master/0682-baseball-game) |
 | [1047-remove-all-adjacent-duplicates-in-string](https://github.com/sunnykumar11764/leetcode/tree/master/1047-remove-all-adjacent-duplicates-in-string) |
 ## Bracket Sequences
 |  |
 | ------- |
 | [0020-valid-parentheses](https://github.com/sunnykumar11764/leetcode/tree/master/0020-valid-parentheses) |
+## Simulation
+|  |
+| ------- |
+| [0682-baseball-game](https://github.com/sunnykumar11764/leetcode/tree/master/0682-baseball-game) |
 <!---LeetCode Topics End-->
